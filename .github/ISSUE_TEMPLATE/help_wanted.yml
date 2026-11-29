@@ -1,0 +1,25 @@
+name: Help wanted
+description: Research or design help that needs more judgment than a typo fix
+title: "[help wanted] "
+labels:
+  - help wanted
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this when the project needs a sourced note, a schema check, or a
+        design option. Do not ask contributors to wire mains or to publish an
+        unreviewed circuit for a live panel.
+  - type: textarea
+    id: need
+    attributes:
+      label: What help is needed
+    validations:
+      required: true
+  - type: textarea
+    id: done
+    attributes:
+      label: What a useful answer looks like
+      description: For example a short note in a doc, with sources, and with the uncertainties left visible.
+    validations:
+      required: true

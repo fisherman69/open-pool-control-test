@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Safety notes
+    url: https://github.com/fisherman69/open-pool-control-test/blob/main/docs/SAFETY.md
+    about: Read this before suggesting mains wiring, relay hookups, or chemical dosing.
+  - name: Roadmap
+    url: https://github.com/fisherman69/open-pool-control-test/blob/main/docs/ROADMAP.md
+    about: Planned phases and starter tasks. The firmware is not functional yet.

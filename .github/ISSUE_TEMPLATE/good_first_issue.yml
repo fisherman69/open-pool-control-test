@@ -1,0 +1,25 @@
+name: Good first issue
+description: A small task a new contributor can finish in the docs or the stubs
+title: "[good first issue] "
+labels:
+  - good first issue
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Starter tasks already sketched in docs/ROADMAP.md are a good source.
+        Keep the task away from mains wiring and dosing.
+  - type: textarea
+    id: task
+    attributes:
+      label: Task
+      description: What the contributor would change, and how they can tell they are done.
+    validations:
+      required: true
+  - type: textarea
+    id: bounds
+    attributes:
+      label: Out of bounds
+      description: Name the things this task must not do, such as flashing hardware or turning a GPIO on.
+    validations:
+      required: true

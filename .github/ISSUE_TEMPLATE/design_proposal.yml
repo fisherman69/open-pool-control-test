@@ -1,0 +1,34 @@
+name: Design proposal
+description: Suggest a design change without claiming a result we do not have
+title: "[design] "
+labels:
+  - enhancement
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Proposals are plans. Please do not describe a prototype, a deployment,
+        or a water test unless the repository already contains the evidence.
+  - type: checkboxes
+    id: stage
+    attributes:
+      label: Early-stage check
+      options:
+        - label: I am describing a goal or a design choice, not a working feature.
+          required: true
+        - label: This proposal does not add chemical dosing or a way to force a mains load on.
+          required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: Proposal
+      description: What should change, and which doc or source file it touches.
+    validations:
+      required: true
+  - type: textarea
+    id: open
+    attributes:
+      label: What is still undecided
+      description: List the open questions. A finished tone is a bad fit for this stage.
+    validations:
+      required: true

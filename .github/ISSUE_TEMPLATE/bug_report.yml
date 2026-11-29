@@ -1,0 +1,44 @@
+name: Bug report
+description: A problem in the docs, the firmware skeleton, or the draft design
+title: "[bug] "
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This project is early stage and not yet functional. Use this form for
+        the repository itself. There is no deployed controller to file against.
+  - type: checkboxes
+    id: stage
+    attributes:
+      label: Early-stage check
+      options:
+        - label: I understand nothing here runs a pool, and this report is about the repository.
+          required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Documentation
+        - Firmware skeleton
+        - Draft API
+        - Hardware notes
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What is wrong
+      description: Quote the file and the sentence or the function. Say what you expected instead.
+    validations:
+      required: true
+  - type: textarea
+    id: safety
+    attributes:
+      label: Safety impact
+      description: If the text could be read as permission to wire mains, mix chemicals, or trust a reading, say so. Otherwise write "none".
+    validations:
+      required: true
