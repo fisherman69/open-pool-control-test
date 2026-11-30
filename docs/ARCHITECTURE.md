@@ -115,7 +115,7 @@ built or flashed in this repository.
 
 A Raspberry Pi port would use the same block names and the same draft API so a
 client would not care which board it talks to. That port has not been started.
-The suggestion list in [ROADMAP.md](ROADMAP.md) includes a one-page note for it.
+See the [Raspberry Pi counterpart](PI.md) for the proposed stub mapping.
 
 ## Planned fail-off rules
 
