@@ -47,6 +47,14 @@ it. Please do not report a green hardware run unless you actually performed
 one and you describe the bench setup. A bench setup means a low-voltage board
 and an LED at most. It does not mean a pump.
 
+## Check draft REST routes
+
+From the repository root, run `python3 -m unittest discover -s tests -v`.
+The test compares the method and path declarations in [docs/API.md](docs/API.md)
+with the firmware's draft route table. It reads source files only and does not
+start a server or require a board. Use a standalone inline-code line for each
+route in the API draft, with example query parameters on that line if needed.
+
 ## Commit messages
 
 Use a short sentence that says what changed. The MIT license in
