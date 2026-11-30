@@ -1,0 +1,8 @@
+{
+  "channel": "ph",
+  "value": null,
+  "unit": "pH",
+  "valid": false,
+  "observed_at": null,
+  "quality": "not_implemented"
+}
