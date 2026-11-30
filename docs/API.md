@@ -234,7 +234,7 @@ Sensor, `homeassistant/sensor/openpool/ph/config`:
   "unit_of_measurement": "pH",
   "unique_id": "openpool-placeholder-ph",
   "availability_topic": "openpool/health",
-  "availability_template": "{{ 'offline' if value_json.functional == false else 'online' }}",
+  "availability_template": "{{ 'online' if value_json is mapping and value_json.get('functional') is sameas true else 'offline' }}",
   "payload_available": "online",
   "payload_not_available": "offline",
   "device": {
@@ -244,8 +244,15 @@ Sensor, `homeassistant/sensor/openpool/ph/config`:
 }
 ```
 
-While `functional` is false, the availability template marks the entity
-unavailable. That is deliberate.
+Only a health payload containing the JSON boolean `"functional": true`
+marks the pH entity available. False, missing, or unexpected values mark it
+unavailable. Availability is separate from the reading: if the entity is
+available but a sample has `"value": null`, the numeric sensor state is
+unknown.
+
+See Home Assistant's [MQTT discovery](https://www.home-assistant.io/integrations/mqtt/#mqtt-discovery)
+and [MQTT sensor](https://www.home-assistant.io/integrations/sensor.mqtt/#state_topic)
+documentation for the topic format and numeric state handling.
 
 Pump state as a binary sensor with **no** `command_topic`,
 `homeassistant/binary_sensor/openpool/pump/config`:
