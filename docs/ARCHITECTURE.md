@@ -195,9 +195,9 @@ bench host" on that decision.
 - Where history lives: on-chip flash, a microSD card, or the MQTT broker's
   store. Flash wear is part of that choice.
 - How alerts leave the board after the local log exists.
-- How a particular heater expects to be enabled. Many want a dry contact on a
-  control circuit rather than a relay in the power feed. The manual and an
-  electrician decide. This repo will not publish a one-size wiring diagram.
+- Which manufacturer-supported interface a particular heater uses. See
+  [heater enable interfaces](HEATER_INTERFACES.md) for terminology and examples.
+  This repo does not specify a wiring diagram or support a heater yet.
 - Whether pump scheduling should refuse to start when a flow or pressure
   signal is missing, or should only record the mismatch. Recording is the
   earlier step.
