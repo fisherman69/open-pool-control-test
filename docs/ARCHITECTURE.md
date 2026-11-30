@@ -163,7 +163,9 @@ not produce a meaningful pH. ORP can swing negative, and the ESP32 ADC only
 measures a positive range, so a future front end has to shift or scale that
 signal on purpose. Temperature belongs in the pH calculation because the
 electrode slope changes with temperature. None of that analog design is in
-this repository, and this file is not a schematic.
+this repository, and this file is not a schematic. See the
+[isolated pH front-end options](PH_ISOLATION.md) for design trade-offs and
+what would need review.
 
 TDS and salinity are separate channels in the draft API because a salt
 chlorine generator's label speaks in salinity, while a cheap conductivity pen
