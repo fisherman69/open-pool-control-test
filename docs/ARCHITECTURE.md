@@ -100,8 +100,8 @@ draft API keeps those on separate fields.
 ## Firmware map
 
 The ESP32 tree is the only code. It targets a classic ESP32 module via
-PlatformIO (`board = esp32dev`) and the Arduino framework. It has not been
-built or flashed in this repository.
+PlatformIO (`board = esp32dev`, `platform = espressif32@9.0.0`) and the
+Arduino framework. CI compiles it. It has not been flashed in this repository.
 
 | Piece | File | Behavior in this tree |
 | --- | --- | --- |

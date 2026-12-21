@@ -12,7 +12,8 @@ This repository is the idea and the early design. It is not a working
 controller. There is no prototype, no deployment, and no water-test result
 behind these documents. The firmware skeleton is written to print a banner and
 leave every output off. It does not read a probe, join a network, or run a
-pool. It has not been built or flashed here.
+pool. GitHub Actions compiles that skeleton cleanly for the ESP32 target. It
+has not been flashed to hardware, and the sources are still early-stage stubs.
 
 ## Contents
 
@@ -87,16 +88,31 @@ drowning.
 ├── docs
 │   ├── API.md              Draft REST and MQTT
 │   ├── ARCHITECTURE.md     Block diagram and open questions
+│   ├── PH_ISOLATION.md     Isolated pH front-end options, research note only
+│   ├── PI.md               Raspberry Pi counterpart, design note only
 │   ├── ROADMAP.md          Phases, all of them ahead
 │   ├── SAFETY.md           Electrical, chemical, and bench limits
-│   └── WATER_CHEMISTRY.md  Background ranges, not advice
-├── firmware                PlatformIO ESP32 skeleton, not functional
+│   ├── WATER_CHEMISTRY.md  Background ranges, not advice
+│   └── examples            Downloadable draft API response bodies
+│       ├── alerts.json
+│       ├── health.json
+│       ├── history.json
+│       ├── not-implemented.json
+│       ├── outputs.json
+│       └── sensor.json
+├── firmware                PlatformIO ESP32 skeleton, compiles in CI, not flashed
 │   ├── include/
 │   ├── platformio.ini
 │   └── src/
 ├── hardware
 │   └── BOM.md              Draft parts and price estimates
-└── .github/ISSUE_TEMPLATE
+├── tests
+│   ├── scheduler           Host check that the scheduler stub stays off
+│   └── test_api_routes.py  Draft REST routes stay in sync with firmware
+└── .github
+    ├── ISSUE_TEMPLATE
+    └── workflows
+        └── ci.yml          REST sync, host scheduler, and ESP32 builds
 ```
 
 ## Contributing
