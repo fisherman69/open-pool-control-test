@@ -185,6 +185,21 @@ until the store exists. An empty 200 would look like a working logger.
 Same rule: 501 until an alert policy exists. Limits are operator-set. There is
 no factory limit that means "safe."
 
+## Downloadable draft responses
+
+These JSON files mirror the examples above. They are fixtures for docs and
+client tests. They are not responses captured from a running controller.
+The sensor fixture has `valid: false` and `value: null`. The empty history
+and alerts fixtures show planned body shapes, not successful responses
+from implemented endpoints.
+
+- [Not implemented](examples/not-implemented.json)
+- [Health](examples/health.json)
+- [Sensor](examples/sensor.json)
+- [Outputs](examples/outputs.json)
+- [History](examples/history.json)
+- [Alerts](examples/alerts.json)
+
 ## MQTT topics
 
 Prefix: `openpool/`. Nothing publishes to it. QoS and retained flags are

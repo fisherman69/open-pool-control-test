@@ -1,0 +1,7 @@
+{
+  "outputs": [
+    { "load": "pump", "commanded_on": false, "feedback": "none" },
+    { "load": "heater", "commanded_on": false, "feedback": "none" },
+    { "load": "lights", "commanded_on": false, "feedback": "none" }
+  ]
+}
