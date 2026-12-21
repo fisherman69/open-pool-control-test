@@ -3,8 +3,10 @@
 **Status: Early stage, not yet functional.**
 
 PlatformIO project for a classic ESP32 module (`board = esp32dev`, Arduino
-framework). It has not been built or flashed in this repository. The sources
-are written so that a future run would print a banner, then:
+framework, `platform = espressif32@9.0.0`). GitHub Actions compiles this tree
+cleanly for `esp32dev`, both with the default flags and with
+`-D POOL_ENABLE_BENCH_GPIO=1`. It has not been flashed to hardware. The
+sources are early-stage stubs. A run on a board would print a banner, then:
 
 - `SensorHub::read` returns an invalid sample for every channel
 - `Scheduler::tick` forces every load off and refuses to store a schedule
@@ -28,8 +30,10 @@ src/       Implementations that stop short on purpose
 platformio.ini
 ```
 
-The draft build command, unverified:
+CI runs both of these from this directory. The second appends the bench flag
+to the flags already in `platformio.ini`. Neither image has been flashed.
 
 ```text
 pio run -e esp32dev
+PLATFORMIO_BUILD_FLAGS="-D POOL_ENABLE_BENCH_GPIO=1" pio run -e esp32dev
 ```

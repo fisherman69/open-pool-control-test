@@ -1,0 +1,50 @@
+name: CI
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+
+jobs:
+  rest-routes:
+    name: REST route sync
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Compare draft REST routes
+        run: python3 -m unittest discover -s tests -v
+
+  scheduler:
+    name: Host scheduler
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Compile and run the scheduler stub check
+        run: |
+          work=$(mktemp -d)
+          c++ -std=c++17 -Wall -Wextra -Werror \
+            -Itests/scheduler -Ifirmware/include \
+            firmware/src/scheduler.cpp tests/scheduler/test_scheduler.cpp \
+            -o "$work/test_scheduler"
+          "$work/test_scheduler"
+
+  firmware:
+    name: ESP32 firmware
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: firmware
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install PlatformIO
+        run: python -m pip install --upgrade "platformio==6.2.0"
+      - name: Default esp32dev build
+        run: pio run -e esp32dev
+      - name: Bench GPIO esp32dev build
+        run: pio run -e esp32dev -t clean && pio run -e esp32dev
+        env:
+          PLATFORMIO_BUILD_FLAGS: "-D POOL_ENABLE_BENCH_GPIO=1"
