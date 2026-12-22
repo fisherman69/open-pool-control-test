@@ -30,5 +30,5 @@ for background on recording buffer temperature and checking electrode response.
 The sample arithmetic is `(177 - 0) / (4.00 - 7.00) = -59 mV/pH`.
 It illustrates the units and sign, not an acceptance threshold. A repeated
 reference pH makes that division undefined; a missing temperature prevents
-the check. All three examples still leave commit refused in the current
-stub. They are not readings and do not change the API draft.
+the check. The current stub still refuses commit in all of these cases.
+They are not readings and do not change the API draft.
