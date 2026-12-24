@@ -81,10 +81,12 @@ drowning.
 
 ```text
 .
+├── CHANGELOG.md
 ├── CODE_OF_CONDUCT.md
 ├── CONTRIBUTING.md
 ├── LICENSE
 ├── README.md
+├── SECURITY.md
 ├── docs
 │   ├── API.md              Draft REST and MQTT
 │   ├── ARCHITECTURE.md     Block diagram and open questions
