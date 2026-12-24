@@ -134,7 +134,7 @@ smaller ones and `help wanted` where judgment or research matters.
 | Host-side test that the scheduler stays off | good first issue | Locks the stub behavior. Needs a seam that does not require the ESP32 toolchain. |
 | Check the REST route table against `docs/API.md` | good first issue | The draft and `firmware/src/api.cpp` can drift. A test or a single shared list would catch that. |
 | Add JSON examples for the draft responses | good first issue | Files under a `docs/examples/` folder, copied from the API doc, with `valid` left false. |
-| Document the calibration session on paper | good first issue | Buffers, temperature, slope check, and a commit that stays refused. No hardware. |
+| [Document the calibration session on paper](CALIBRATION.md) | good first issue | Buffers, temperature, slope check, and a commit that stays refused. No hardware. |
 | Correct the Home Assistant discovery examples | help wanted | Check them against the current MQTT discovery schema. The examples are untested. |
 | Research note on an isolated pH front end | help wanted | Citations and options only. Not a circuit to build onto a powered panel. |
 | Note how heaters expect to be enabled | help wanted | Dry contact, millivolt, or something else, from manuals, summarized. No wiring steps. |
