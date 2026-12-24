@@ -81,13 +81,16 @@ drowning.
 
 ```text
 .
+├── CHANGELOG.md
 ├── CODE_OF_CONDUCT.md
 ├── CONTRIBUTING.md
 ├── LICENSE
 ├── README.md
+├── SECURITY.md
 ├── docs
 │   ├── API.md              Draft REST and MQTT
 │   ├── ARCHITECTURE.md     Block diagram and open questions
+│   ├── CALIBRATION.md      Paper pH calibration session, not implemented
 │   ├── PH_ISOLATION.md     Isolated pH front-end options, research note only
 │   ├── PI.md               Raspberry Pi counterpart, design note only
 │   ├── ROADMAP.md          Phases, all of them ahead
