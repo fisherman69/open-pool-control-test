@@ -18,9 +18,10 @@ This repository has no tagged release yet.
   `not-implemented.json`, `outputs.json`, `sensor.json`). No process listens
   for the draft API.
 - Design notes: `docs/ARCHITECTURE.md`, `docs/SAFETY.md`,
-  `docs/WATER_CHEMISTRY.md`, `docs/PI.md` (Raspberry Pi counterpart), and
-  `docs/PH_ISOLATION.md` (isolated pH front-end options). Also present:
-  `docs/ROADMAP.md` and `hardware/BOM.md`.
+  `docs/WATER_CHEMISTRY.md`, `docs/PI.md` (Raspberry Pi counterpart),
+  `docs/PH_ISOLATION.md` (isolated pH front-end options), and
+  `docs/CALIBRATION.md` (paper pH calibration session; calibration is not
+  implemented). Also present: `docs/ROADMAP.md` and `hardware/BOM.md`.
 - REST route sync test (`tests/test_api_routes.py`) that compares draft REST
   paths in `docs/API.md` with the firmware route table. It reads source files
   only and does not start a server.
